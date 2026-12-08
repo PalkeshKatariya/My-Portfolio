@@ -1,6 +1,7 @@
 node_modules/
 *.db
 *.sqlite
+.env
 public/uploads/
 thumbs/
 work/
@@ -9,4 +10,3 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 Supabase pass.txt
-config.bat
